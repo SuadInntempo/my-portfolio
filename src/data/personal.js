@@ -12,7 +12,6 @@ export const personalInfo = {
 };
 
 export const navigation = [
-  ["Home", "home"], ["Projects", "projects"], ["Expertise", "expertise"],
-  ["Research", "research"], ["Publications", "publications"],
+  ["Home", "home"], ["Work", "projects"], ["Research", "research"],
   ["About", "about"], ["Contact", "contact"],
 ];
